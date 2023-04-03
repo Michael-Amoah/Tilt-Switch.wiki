@@ -25,11 +25,12 @@ This is my Midterm Project for ECE 484 Embedded Systems where I interfaced with 
 <img width="669" alt="Screen Shot 2023-04-03 at 1 20 53 PM" src="https://user-images.githubusercontent.com/64275551/229581998-3006e5c8-e42e-4035-ba2d-5a491dda08e1.png">
 
 
-### ON
+## ON
+When the switch is tilted the LED and Buzzer will turn ON and the output of the switch will be LOW.
 
 
-
-### OFF
+## OFF
+When the switch is not tilted the LED and Buzzer will remain OFF and the output of the switch will be HIGH.
 
 
 ***
