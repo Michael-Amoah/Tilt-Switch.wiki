@@ -22,9 +22,8 @@ This is my Midterm Project for ECE 484 Embedded Systems where I interfaced with 
 ### Specifications
 
 ### ON
-<img width="692" alt="Screen Shot 2023-03-12 at 11 39 20 PM" src="https://user-images.githubusercontent.com/64275551/229577663-45628d0b-b9b0-4de7-b7fb-76ea223855ed.png">
 
-
+<img src="https://user-images.githubusercontent.com/64275551/229580320-a8049abf-7cce-418e-9e36-3807ab55cb78.PNG" width="100" height="100">
 ### OFF
 
 
