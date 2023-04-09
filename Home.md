@@ -1,6 +1,6 @@
 # **Welcome to the Tilt-Switch wiki!**
 
-This is my midterm project for ECE 484 Embedded Systems where I interfaced a tilt switch.
+This is my midterm project for ECE 484 Embedded Systems where I interfaced a tilt switch. 
 
 
 ## Tilt Switch
