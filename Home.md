@@ -1,6 +1,6 @@
 # **Welcome to the Tilt-Switch wiki!**
 
-This is my Midterm Project for ECE 484 Embedded Systems where I interfaced with a tilt switch.
+This is my midterm project for ECE 484 Embedded Systems where I interfaced a tilt switch.
 
 
 ***
@@ -11,7 +11,7 @@ This is my Midterm Project for ECE 484 Embedded Systems where I interfaced with 
 3. LED
 4. Buzzer
 5. 220Ω Resistor
-6. BreadBoard
+6. Breadboard
 7. Jumper Wires
 
 
