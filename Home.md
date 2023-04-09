@@ -6,7 +6,7 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 ***
 
 
-### Components Required
+## Components Required
 1. Tilt Switch
 2. Microcontroller (Arduino Uno)
 3. LED
