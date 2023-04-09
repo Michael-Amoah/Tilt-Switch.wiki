@@ -4,6 +4,7 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 
 
 ## Tilt Switch
+A tilt switch is an inclinometer that can detect the tilting of an object. When tilted it activates or deactivates.
 <img src="https://user-images.githubusercontent.com/64275551/229580320-a8049abf-7cce-418e-9e36-3807ab55cb78.PNG" width="100" height="100">
 
 ### Specifications
