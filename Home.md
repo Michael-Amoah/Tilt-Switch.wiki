@@ -23,7 +23,6 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 6. Breadboard
 7. Jumper Wires
 
-***
 ## Schematic
 <img width="669" alt="Schematic" src="https://user-images.githubusercontent.com/64275551/230800300-9799899d-bf6a-466c-976a-178a6867f10d.png">
 
