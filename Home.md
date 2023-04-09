@@ -32,11 +32,11 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 
 ***
 
-## ON
+## On
 When the switch is tilted the LED and Buzzer will turn ON and the output of the switch will be LOW.
 
 
-## OFF
+## Off
 When the switch is not tilted the LED and Buzzer will remain OFF and the output of the switch will be HIGH.
 
 
