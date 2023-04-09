@@ -5,6 +5,16 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 
 ***
 
+## Tilt Switch
+<img src="https://user-images.githubusercontent.com/64275551/229580320-a8049abf-7cce-418e-9e36-3807ab55cb78.PNG" width="100" height="100">
+
+### Specifications
+		
+<img width="669" alt="Screen Shot 2023-04-03 at 1 20 53 PM" src="https://user-images.githubusercontent.com/64275551/229581998-3006e5c8-e42e-4035-ba2d-5a491dda08e1.png">
+
+
+
+***
 
 ## Components Required
 1. Tilt Switch
@@ -14,16 +24,6 @@ This is my midterm project for ECE 484 Embedded Systems where I interfaced a til
 5. 220Ω Resistor
 6. Breadboard
 7. Jumper Wires
-
-
-***
-
-## Tilt Switch
-<img src="https://user-images.githubusercontent.com/64275551/229580320-a8049abf-7cce-418e-9e36-3807ab55cb78.PNG" width="100" height="100">
-
-### Specifications
-		
-<img width="669" alt="Screen Shot 2023-04-03 at 1 20 53 PM" src="https://user-images.githubusercontent.com/64275551/229581998-3006e5c8-e42e-4035-ba2d-5a491dda08e1.png">
 
 ***
 ## Schematic
