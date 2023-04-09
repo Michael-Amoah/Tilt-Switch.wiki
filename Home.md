@@ -41,5 +41,3 @@ When the switch is not tilted the LED and Buzzer will remain OFF and the output 
 ***
 ## Video
 [Interfacing Tilt Switch Video](https://www.youtube.com/watch?v=teMGRQlNO0g)
-
-## Conclusion
